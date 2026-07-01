@@ -1,0 +1,38 @@
+[
+  {
+    "source_system": "db2",
+    "source_key": "DB2-004821-MX-1P",
+    "legacy_supplier_id": "004821",
+    "country_code": "MX",
+    "type_of_business": "1P",
+    "legal_name": "Acme Foods Mexico SA de CV",
+    "customs_broker_id": "BRK-2201",
+    "import_license_ref": "IMP-MX-4412",
+    "incoterms": "DDP",
+    "import_flag": true,
+    "ship_from_address": {"line1": "Parque Ind 12", "city": "Monterrey", "state": "NL", "zip": "64000", "country": "MX"},
+    "payment_terms": "NET45",
+    "payment_currency": "MXN",
+    "operational_status": "ACTIVE",
+    "vendor_class_cd": "IMPORT",
+    "fulfillment_mode": "OWNED",
+    "source_updated_at": "2026-03-07T07:00:00Z",
+    "batch_id": "DB2-20260307"
+  },
+  {
+    "source_system": "db2",
+    "source_key": "DB2-008394-US-3P",
+    "legacy_supplier_id": "008394",
+    "country_code": "US",
+    "type_of_business": "3P",
+    "legal_name": "Northline Marketplace US",
+    "payment_terms": "NET15",
+    "payment_currency": "USD",
+    "vendor_class_cd": "MARKETPLACE",
+    "fulfillment_mode": "MARKETPLACE",
+    "import_flag": false,
+    "operational_status": "ACTIVE",
+    "source_updated_at": "2026-03-04T12:00:00Z",
+    "batch_id": "DB2-20260304"
+  }
+]

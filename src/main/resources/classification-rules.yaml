@@ -1,0 +1,20 @@
+classification:
+  relationship_types:
+    - when:
+        column: type_of_business
+      map:
+        "1P": 1P
+        "DSV": DSV
+        "3P": 3P
+    - when:
+        column: fulfillment_mode
+        equals: DROP_SHIP
+      assign: DSV
+    - when:
+        column: vendor_class_cd
+        equals: MARKETPLACE
+      assign: 3P
+  country_roles:
+    remit_to: remit_to_address
+    ship_from: ship_from_address
+    import: import_flag

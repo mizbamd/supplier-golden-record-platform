@@ -1,0 +1,25 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: supplier-golden-record-platform
+  kafka:
+    bootstrap-servers: ${KAFKA_BOOTSTRAP:localhost:9092}
+    listener:
+      auto-startup: ${SUPPLIER_KAFKA_LISTENER:false}
+
+supplier:
+  kafka:
+    enabled: ${SUPPLIER_KAFKA_ENABLED:true}
+    golden-record-topic: supplier.golden-record.changed
+    source-cdc-topic: supplier.source.cdc
+    consumer-group: supplier-mdm-materializer
+  batch:
+    reconcile-cron: "0 0 2 * * *"
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
